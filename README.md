@@ -1,64 +1,88 @@
 # Road Accident Analysis
 
-Road Accident Analysis Dashboard using Power BI
-
 ## Project Overview
-This project focuses on analysing road accident data using Power BI to identify accident patterns, trends and key insights. It helps understand accident severity, vehicle involvement, weather conditions and other factors related to road accidents.
 
-## Project Objectives
-- Analyse road accidents by year and month.
-- Identify accident patterns based on vehicle types.
-- Understand accident severity levels.
-- Analyse the impact of weather and road conditions.
-- Identify accident trends based on time of day.
-- Present key insights through interactive visualisations.
+Road Accident Analysis is a course project developed using Microsoft Power BI to analyse road accident data and identify patterns, trends and insights through interactive visualizations.
 
-## Tools & Technologies
+## Project Objective
+
+- Analyse road accident records.
+- Identify accident trends and patterns.
+- Understand accident severity and casualties.
+- Analyse accidents based on city, weather, vehicle and road conditions.
+- Develop an interactive Power BI dashboard.
+
+## Tools and Technologies
+
 - Microsoft Power BI
 - Microsoft Excel
 - Power Query
 - DAX
-- CSV
+- Excel Dataset
 
-## Dataset Information
-The dataset contains 2,000 simulated road accident records prepared for data analysis and dashboard development.
+## Dataset Description
 
-### Key Dataset Fields
-- Accident Date
-- Accident Time
-- City
-- Road Type
-- Vehicle Type
-- Weather Condition
-- Road Condition
-- Light Condition
-- Possible Cause
-- Accident Severity
-- Casualties
-- Injured
-- Fatalities
+The project uses a simulated educational dataset containing 2,000 road accident records.
 
-## Dashboard Features
+**Dataset:** `Road_Accident_Analysis_Improved_Dataset.xlsx`
+
+## Power BI Dashboard
+
+The dashboard provides an interactive overview of road accident statistics and helps identify important patterns through different visualizations and filters.
+
+### Dashboard Preview
+
+*The dashboard includes KPI cards, charts and interactive slicers to explore accident data by city and severity.*
+![Road Accident Analysis Dashboard](Power%208.png)
+
+### Key Performance Indicators
+
 - Total Accidents
 - Total Casualties
-- Total Injuries
+- Total Injured
 - Total Fatalities
-- Accidents by Year and Month
-- Accidents by Vehicle Type
-- Accidents by Weather Condition
-- Accidents by Road Condition
+
+### Dashboard Visualizations
+
+- Accidents by City
 - Accidents by Severity
-- Accidents by Hour
+- Accidents by Weather Condition
+- Accidents by Vehicle Type
+- Accidents by Road Type
+- Accidents by Light Condition
+- Accidents by Possible Cause
+- Accidents by Road Condition
+- Monthly Accident Trend
+
+### Interactive Filters
+
+- City
+- Accident Severity
 
 ## Project Workflow
-1. Dataset preparation using Excel.
-2. Data cleaning and transformation using Power Query.
-3. Data modelling and calculations using DAX.
-4. Dashboard creation using Power BI.
-5. Analysis and interpretation of key insights.
+
+1. Dataset Import
+2. Data Cleaning using Power Query
+3. Data Transformation
+4. DAX Measure Creation
+5. Dashboard Development
+6. Data Visualization and Analysis
+
+## Project Files
+
+- `Road_Accident_Analysis_Improved_Dataset.xlsx` – Dataset
+- Power BI `.pbix` file – Editable dashboard
+- `Power 8.png` – Dashboard screenshot
+- `Project_Description.md` – Project description
 
 ## Project Status
-Dataset preparation and GitHub upload completed. Power BI dashboard development in progress.
+
+Power BI dashboard developed and uploaded to GitHub.
 
 ## Author
+
 Ummul Fathima Thahsin S
+
+- B.Tech – Computer Science and Engineering (Cyber Security)
+- M.Tech – Computer Science and Engineering (Pursuing)
+- B.S. Abdur Rahman Crescent Institute of Science and Technology
